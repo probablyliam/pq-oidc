@@ -11,7 +11,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "devDependencies": {
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.1.1",
     "vite": "8.3.2"
@@ -24,7 +24,7 @@
     "@noble/post-quantum": "0.7.1",
     "@pq-oidc/scan-core": "0.1.0",
     "@pq-oidc/token-kit": "0.1.0",
-    "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   }
 }
